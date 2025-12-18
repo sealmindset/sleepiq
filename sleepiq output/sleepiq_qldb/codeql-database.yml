@@ -1,0 +1,11 @@
+---
+sourceLocationPrefix: /app/output/sleepiq
+baselineLinesOfCode: 997425
+unicodeNewlines: false
+columnKind: utf16
+primaryLanguage: java
+creationMetadata:
+  cliVersion: 2.21.0
+  creationTime: 2025-12-18T03:36:38.813813471Z
+buildMode: none
+finalised: true

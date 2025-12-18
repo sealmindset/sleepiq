@@ -1,0 +1,10 @@
+[2025-12-18 03:48:52] This is codeql query run exception-message-injection.ql -d=/app/output/sleepiq_qldb --threads=8 -o outputs/exception-message-injection.bqrs
+[2025-12-18 03:48:52] Log file was started late.
+[2025-12-18 03:48:53] Calling plumbing command: codeql resolve ram --dataset=/app/output/sleepiq_qldb/db-java --format=json
+[2025-12-18 03:48:53] [PROGRESS] resolve ram> Stringpool size measured as 46170586
+[2025-12-18 03:48:53] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1018M"
+                      ]
+[2025-12-18 03:48:53] Chaining via /tmp/codeql.zV6XBQS9 to plumbing: execute queries -J-Xmx1018M --verbosity=progress --logdir=/app/output/sleepiq_qldb/log --evaluator-log-level=5 --threads=8 --warnings=show --dynamic-join-order-mode=none --qlconfig-file=/app/custom_queries/qlconfig.yml --output=/app/custom_queries/outputs/exception-message-injection.bqrs -- /app/output/sleepiq_qldb/db-java path:/app/custom_queries/exception-message-injection.ql
+[2025-12-18 03:48:53] Exiting with code 70

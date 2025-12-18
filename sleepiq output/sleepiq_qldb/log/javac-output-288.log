@@ -1,0 +1,621 @@
+[2025-12-18 03:37:38] [javac-output-288] /app/output/sleepiq/sources/okhttp3/internal/connection/RealConnectionPool.java:33: error: cannot access RealConnectionPool$cleanupTask$1
+[2025-12-18 03:37:38] [javac-output-288]     private final RealConnectionPool$cleanupTask$1 cleanupTask;
+[2025-12-18 03:37:38] [javac-output-288]                   ^
+[2025-12-18 03:37:38] [javac-output-288]   bad class file: /app/output/sleepiq_qldb/working/jars/com/squareup/okhttp3/okhttp-jvm/5.0.0-alpha.9/okhttp-jvm-5.0.0-alpha.9.jar(/okhttp3/internal/connection/RealConnectionPool$cleanupTask$1.class)
+[2025-12-18 03:37:38] [javac-output-288]     bad enclosing method attribute for class RealConnectionPool$cleanupTask$1
+[2025-12-18 03:37:38] [javac-output-288]     Please remove or make sure it appears in the correct subdirectory of the classpath.
+[2025-12-18 03:37:38] [javac-output-288] /app/output/sleepiq/sources/okhttp3/internal/connection/RealCall.java:56: error: cannot access RealCall$timeout$1
+[2025-12-18 03:37:38] [javac-output-288]     private final RealCall$timeout$1 timeout;
+[2025-12-18 03:37:38] [javac-output-288]                   ^
+[2025-12-18 03:37:38] [javac-output-288]   bad class file: /app/output/sleepiq_qldb/working/jars/com/squareup/okhttp3/okhttp-jvm/5.0.0-alpha.9/okhttp-jvm-5.0.0-alpha.9.jar(/okhttp3/internal/connection/RealCall$timeout$1.class)
+[2025-12-18 03:37:38] [javac-output-288]     bad enclosing method attribute for class RealCall$timeout$1
+[2025-12-18 03:37:38] [javac-output-288]     Please remove or make sure it appears in the correct subdirectory of the classpath.
+[2025-12-18 03:37:38] [javac-output-288] /app/output/sleepiq/sources/okhttp3/internal/cache/DiskLruCache.java:45: error: cannot access DiskLruCache$cleanupTask$1
+[2025-12-18 03:37:38] [javac-output-288]     private final DiskLruCache$cleanupTask$1 cleanupTask;
+[2025-12-18 03:37:38] [javac-output-288]                   ^
+[2025-12-18 03:37:38] [javac-output-288]   bad class file: /app/output/sleepiq_qldb/working/jars/com/squareup/okhttp3/okhttp-jvm/5.0.0-alpha.9/okhttp-jvm-5.0.0-alpha.9.jar(/okhttp3/internal/cache/DiskLruCache$cleanupTask$1.class)
+[2025-12-18 03:37:38] [javac-output-288]     bad enclosing method attribute for class DiskLruCache$cleanupTask$1
+[2025-12-18 03:37:38] [javac-output-288]     Please remove or make sure it appears in the correct subdirectory of the classpath.
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/appcompat/widget/ActionMenuView.java:162: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r14;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/appcompat/widget/ActionMenuView.java:162: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r14;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/appcompat/widget/ActionMenuView.java:162: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r14;
+[2025-12-18 03:38:00] [javac-output-288]               ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/core/content/d/e.java:22: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? r0 = (Object[]) Array.newInstance(tArr.getClass().getComponentType(), c(i2));
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/core/content/d/e.java:22: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? r0 = (Object[]) Array.newInstance(tArr.getClass().getComponentType(), c(i2));
+[2025-12-18 03:38:00] [javac-output-288]              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/core/content/d/e.java:22: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]             ?? r0 = (Object[]) Array.newInstance(tArr.getClass().getComponentType(), c(i2));
+[2025-12-18 03:38:00] [javac-output-288]                                                                                            ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/core/widget/d.java:8: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final boolean a;
+[2025-12-18 03:38:00] [javac-output-288]                                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/core/widget/d.java:10: error: initializers not allowed in interfaces
+[2025-12-18 03:38:00] [javac-output-288]     static {
+[2025-12-18 03:38:00] [javac-output-288]            ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:66: error: '{' expected
+[2025-12-18 03:38:00] [javac-output-288]         enum a extends b {
+[2025-12-18 03:38:00] [javac-output-288]               ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:66: error: enum constant expected here
+[2025-12-18 03:38:00] [javac-output-288]         enum a extends b {
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:67: error: invalid method declaration; return type required
+[2025-12-18 03:38:00] [javac-output-288]             a(String str, int i2, c cVar, int i3) {
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:70: error: ',', '}', or ';' expected
+[2025-12-18 03:38:00] [javac-output-288]         }
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:74: error: '{' expected
+[2025-12-18 03:38:00] [javac-output-288]         enum C0034b extends b {
+[2025-12-18 03:38:00] [javac-output-288]                    ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:74: error: enum constant expected here
+[2025-12-18 03:38:00] [javac-output-288]         enum C0034b extends b {
+[2025-12-18 03:38:00] [javac-output-288]                     ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:75: error: invalid method declaration; return type required
+[2025-12-18 03:38:00] [javac-output-288]             C0034b(String str, int i2, c cVar, int i3) {
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:78: error: ',', '}', or ';' expected
+[2025-12-18 03:38:00] [javac-output-288]         }
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:81: error: '{' expected
+[2025-12-18 03:38:00] [javac-output-288]         enum c extends b {
+[2025-12-18 03:38:00] [javac-output-288]               ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:81: error: enum constant expected here
+[2025-12-18 03:38:00] [javac-output-288]         enum c extends b {
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:82: error: invalid method declaration; return type required
+[2025-12-18 03:38:00] [javac-output-288]             c(String str, int i2, c cVar, int i3) {
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:85: error: ',', '}', or ';' expected
+[2025-12-18 03:38:00] [javac-output-288]         }
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:88: error: '{' expected
+[2025-12-18 03:38:00] [javac-output-288]         enum d extends b {
+[2025-12-18 03:38:00] [javac-output-288]               ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:88: error: enum constant expected here
+[2025-12-18 03:38:00] [javac-output-288]         enum d extends b {
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:89: error: invalid method declaration; return type required
+[2025-12-18 03:38:00] [javac-output-288]             d(String str, int i2, c cVar, int i3) {
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:92: error: ',', '}', or ';' expected
+[2025-12-18 03:38:00] [javac-output-288]         }
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:153: error: invalid method declaration; return type required
+[2025-12-18 03:38:00] [javac-output-288]         private b(String str, int i2, c cVar, int i3) {
+[2025-12-18 03:38:00] [javac-output-288]                 ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/r1.java:189: error: reached end of file while parsing
+[2025-12-18 03:38:00] [javac-output-288] }
+[2025-12-18 03:38:00] [javac-output-288]  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:113: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r5 = 0;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:113: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r5 = 0;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:113: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r5 = 0;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/recyclerview/widget/StaggeredGridLayoutManager.java:1069: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r9 = 0;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/recyclerview/widget/StaggeredGridLayoutManager.java:1069: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r9 = 0;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/recyclerview/widget/StaggeredGridLayoutManager.java:1069: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r9 = 0;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/work/q.java:10: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final b.c a;
+[2025-12-18 03:38:00] [javac-output-288]                              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/work/q.java:14: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final b.C0056b f2663b;
+[2025-12-18 03:38:00] [javac-output-288]                                        ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/work/q.java:61: error: initializers not allowed in interfaces
+[2025-12-18 03:38:00] [javac-output-288]     static {
+[2025-12-18 03:38:00] [javac-output-288]            ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/c/g/b/k/f.java:221: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r8;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/c/g/b/k/f.java:221: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r8;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/c/g/b/k/f.java:221: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r8;
+[2025-12-18 03:38:00] [javac-output-288]              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/aptoideviews/appcoins/BonusAppcView.java:105: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/aptoideviews/appcoins/BonusAppcView.java:105: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/aptoideviews/appcoins/BonusAppcView.java:105: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]             ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]                      ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/aptoideviews/filters/FiltersView.java:51: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r3 = new FilterEventListener() { // from class: cm.aptoide.aptoideviews.filters.FiltersView$filterEventListener$1
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/aptoideviews/filters/FiltersView.java:51: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r3 = new FilterEventListener() { // from class: cm.aptoide.aptoideviews.filters.FiltersView$filterEventListener$1
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/aptoideviews/filters/FiltersView.java:103: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         };
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/account/view/LoginSignUpCredentialsConfiguration.java:98: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/account/view/LoginSignUpCredentialsConfiguration.java:98: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/account/view/LoginSignUpCredentialsConfiguration.java:98: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/account/view/LoginSignUpCredentialsConfiguration.java:103: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r2 = this.cleanBackStack;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/account/view/LoginSignUpCredentialsConfiguration.java:103: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r2 = this.cleanBackStack;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/account/view/LoginSignUpCredentialsConfiguration.java:103: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r2 = this.cleanBackStack;
+[2025-12-18 03:38:00] [javac-output-288]                                    ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/bonus/BonusAppcModel.java:67: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/bonus/BonusAppcModel.java:67: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/bonus/BonusAppcModel.java:67: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/comments/view/ConcreteItemCommentAdder.java:36: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? adapter = this.commentAdderView.getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/comments/view/ConcreteItemCommentAdder.java:36: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? adapter = this.commentAdderView.getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/comments/view/ConcreteItemCommentAdder.java:36: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? adapter = this.commentAdderView.getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]                                                        ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/download/view/outofspace/OutOfSpaceNavigatorWrapper.java:67: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/download/view/outofspace/OutOfSpaceNavigatorWrapper.java:67: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/download/view/outofspace/OutOfSpaceNavigatorWrapper.java:67: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/promotions/Promotion.java:129: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/promotions/Promotion.java:129: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/promotions/Promotion.java:129: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:97: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:97: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:97: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r0 = z;
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:102: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r2 = this.onlyTrustedApps;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:102: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r2 = this.onlyTrustedApps;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:102: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r2 = this.onlyTrustedApps;
+[2025-12-18 03:38:00] [javac-output-288]                                     ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:108: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r22 = this.onlyBetaApps;
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:108: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? r22 = this.onlyBetaApps;
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/search/model/SearchFilters.java:108: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? r22 = this.onlyBetaApps;
+[2025-12-18 03:38:00] [javac-output-288]                                   ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:158: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? adapter = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:158: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? adapter = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:158: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]             ?? adapter = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]                                      ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:194: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? adapter2 = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:194: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? adapter2 = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:194: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]             ?? adapter2 = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]                                       ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:205: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? adapter3 = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]         ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:205: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]         ?? adapter3 = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/updates/view/excluded/ExcludedUpdatesFragment.java:205: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]         ?? adapter3 = getAdapter();
+[2025-12-18 03:38:00] [javac-output-288]                                   ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/view/recycler/displayable/DisplayablesFactory.java:225: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]                     for (?? r0 = z; r0 < min; r0++) {
+[2025-12-18 03:38:00] [javac-output-288]                          ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/view/recycler/displayable/DisplayablesFactory.java:225: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]                     for (?? r0 = z; r0 < min; r0++) {
+[2025-12-18 03:38:00] [javac-output-288]                           ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/view/recycler/displayable/DisplayablesFactory.java:225: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]                     for (?? r0 = z; r0 < min; r0++) {
+[2025-12-18 03:38:00] [javac-output-288]                                   ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/airbnb/lottie/j.java:49: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final Float u;
+[2025-12-18 03:38:00] [javac-output-288]                                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/airbnb/lottie/j.java:50: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final Float v;
+[2025-12-18 03:38:00] [javac-output-288]                                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/airbnb/lottie/j.java:51: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final Float w;
+[2025-12-18 03:38:00] [javac-output-288]                                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/airbnb/lottie/j.java:52: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]     public static final ColorFilter x;
+[2025-12-18 03:38:00] [javac-output-288]                                      ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/airbnb/lottie/j.java:54: error: initializers not allowed in interfaces
+[2025-12-18 03:38:00] [javac-output-288]     static {
+[2025-12-18 03:38:00] [javac-output-288]            ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/bumptech/glide/load/engine/b0/a.java:89: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]         public static final b f9087b;
+[2025-12-18 03:38:00] [javac-output-288]                                     ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/bumptech/glide/load/engine/b0/a.java:92: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]         public static final b f9088c;
+[2025-12-18 03:38:00] [javac-output-288]                                     ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/bumptech/glide/load/engine/b0/a.java:95: error: = expected
+[2025-12-18 03:38:00] [javac-output-288]         public static final b f9089d;
+[2025-12-18 03:38:00] [javac-output-288]                                     ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/bumptech/glide/load/engine/b0/a.java:136: error: initializers not allowed in interfaces
+[2025-12-18 03:38:00] [javac-output-288]         static {
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/facebook/FacebookActivity.java:54: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? wVar = new com.facebook.internal.w();
+[2025-12-18 03:38:00] [javac-output-288]             ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/facebook/FacebookActivity.java:54: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]             ?? wVar = new com.facebook.internal.w();
+[2025-12-18 03:38:00] [javac-output-288]              ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/facebook/FacebookActivity.java:54: error: : expected
+[2025-12-18 03:38:00] [javac-output-288]             ?? wVar = new com.facebook.internal.w();
+[2025-12-18 03:38:00] [javac-output-288]                                                    ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/facebook/o0/l0/g.java:469: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]                 ?? r1 = (String) it.next();
+[2025-12-18 03:38:00] [javac-output-288]                 ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/facebook/o0/l0/g.java:469: error: illegal start of expression
+[2025-12-18 03:38:00] [javac-output-288]                 ?? r1 = (String) it.next();
+[2025-12-18 03:38:00] [javac-output-288]                  ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:10: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:13: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:11: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/ix.java:5: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/g3.java:13: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/k4.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/m4.java:5: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:00] [javac-output-288] /app/output/sleepiq/sources/rx/n/e/o/z.java:4: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:00] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:00] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:10: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:13: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:11: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/ix.java:5: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/g3.java:13: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/k4.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/m4.java:5: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/rx/n/e/o/z.java:4: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:10: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:03] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:03] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:03] [javac-output-288]                ^
+[2025-12-18 03:38:04] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:13: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:04] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:04] [javac-output-288]                ^
+[2025-12-18 03:38:04] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:11: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:04] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:04] [javac-output-288]                ^
+[2025-12-18 03:38:04] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/ix.java:5: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:04] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:04] [javac-output-288]                ^
+[2025-12-18 03:38:04] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/g3.java:13: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:04] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:04] [javac-output-288]                ^
+[2025-12-18 03:38:04] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/k4.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:04] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:04] [javac-output-288]                ^
+[2025-12-18 03:38:04] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/measurement/m4.java:5: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:04] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:04] [javac-output-288]                ^
+[2025-12-18 03:38:05] [javac-output-288] /app/output/sleepiq/sources/rx/n/e/o/z.java:4: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:05] [javac-output-288] import sun.misc.Unsafe;
+[2025-12-18 03:38:05] [javac-output-288]                ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     private static final Unsafe f1384b = B();
+[2025-12-18 03:38:47] [javac-output-288]                          ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     private static final Unsafe f1384b = B();
+[2025-12-18 03:38:47] [javac-output-288]                          ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     private static final Unsafe f1384b = B();
+[2025-12-18 03:38:47] [javac-output-288]                          ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:61: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     static class a implements PrivilegedExceptionAction<Unsafe> {
+[2025-12-18 03:38:47] [javac-output-288]                                                         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:61: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     static class a implements PrivilegedExceptionAction<Unsafe> {
+[2025-12-18 03:38:47] [javac-output-288]                                                         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:61: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     static class a implements PrivilegedExceptionAction<Unsafe> {
+[2025-12-18 03:38:47] [javac-output-288]                                                         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:67: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         public Unsafe run() throws Exception {
+[2025-12-18 03:38:47] [javac-output-288]                ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:67: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         public Unsafe run() throws Exception {
+[2025-12-18 03:38:47] [javac-output-288]                ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:67: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         public Unsafe run() throws Exception {
+[2025-12-18 03:38:47] [javac-output-288]                ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:68: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]             for (Field field : Unsafe.class.getDeclaredFields()) {
+[2025-12-18 03:38:47] [javac-output-288]                                ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:71: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]                 if (Unsafe.class.isInstance(obj)) {
+[2025-12-18 03:38:47] [javac-output-288]                     ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:72: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]                     return (Unsafe) Unsafe.class.cast(obj);
+[2025-12-18 03:38:47] [javac-output-288]                             ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:72: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]                     return (Unsafe) Unsafe.class.cast(obj);
+[2025-12-18 03:38:47] [javac-output-288]                                     ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:238: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe a;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:238: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe a;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:238: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe a;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:240: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         e(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:240: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         e(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:240: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         e(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:81: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         b(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:81: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         b(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:81: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         b(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:136: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         c(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:136: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         c(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:136: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         c(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:191: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         d(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:191: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         d(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:191: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         d(Unsafe unsafe) {
+[2025-12-18 03:38:47] [javac-output-288]           ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:324: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     static Unsafe B() {
+[2025-12-18 03:38:47] [javac-output-288]            ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:324: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     static Unsafe B() {
+[2025-12-18 03:38:47] [javac-output-288]            ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:324: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     static Unsafe B() {
+[2025-12-18 03:38:47] [javac-output-288]            ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:326: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]             return (Unsafe) AccessController.doPrivileged(new a());
+[2025-12-18 03:38:47] [javac-output-288]                     ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:326: warning: [removal] AccessController in java.security has been deprecated and marked for removal
+[2025-12-18 03:38:47] [javac-output-288]             return (Unsafe) AccessController.doPrivileged(new a());
+[2025-12-18 03:38:47] [javac-output-288]                             ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:393: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe unsafe = f1384b;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:428: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe unsafe = f1384b;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/p1.java:575: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe unsafe = f1384b;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:22: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     private static final Unsafe f1413b = p1.B();
+[2025-12-18 03:38:47] [javac-output-288]                          ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:22: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     private static final Unsafe f1413b = p1.B();
+[2025-12-18 03:38:47] [javac-output-288]                          ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:22: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]     private static final Unsafe f1413b = p1.B();
+[2025-12-18 03:38:47] [javac-output-288]                          ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:838: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe unsafe = f1413b;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:38:47] [javac-output-288] /app/output/sleepiq/sources/androidx/datastore/preferences/protobuf/t0.java:1351: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:38:47] [javac-output-288]         Unsafe unsafe = f1413b;
+[2025-12-18 03:38:47] [javac-output-288]         ^
+[2025-12-18 03:39:01] [javac-output-288] /app/output/sleepiq/sources/c/y/a/a/e.java:138: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2025-12-18 03:39:01] [javac-output-288]                 return PropertyValuesHolder.ofObject(str, new a(), d3);
+[2025-12-18 03:39:01] [javac-output-288]                                                                    ^
+[2025-12-18 03:39:01] [javac-output-288]   cast to Object for a varargs call
+[2025-12-18 03:39:01] [javac-output-288]   cast to Object[] for a non-varargs call and to suppress this warning
+[2025-12-18 03:39:01] [javac-output-288] /app/output/sleepiq/sources/c/y/a/a/e.java:144: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2025-12-18 03:39:01] [javac-output-288]             ofObject = PropertyValuesHolder.ofObject(str, aVar, d2);
+[2025-12-18 03:39:01] [javac-output-288]                                                                 ^
+[2025-12-18 03:39:01] [javac-output-288]   cast to Object for a varargs call
+[2025-12-18 03:39:01] [javac-output-288]   cast to Object[] for a non-varargs call and to suppress this warning
+[2025-12-18 03:40:00] [javac-output-288] /app/output/sleepiq/sources/cm/aptoide/pt/install/remote/RemoteInstallationSenderManager.java:213: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2025-12-18 03:40:00] [javac-output-288]         }.execute(null);
+[2025-12-18 03:40:00] [javac-output-288]                   ^
+[2025-12-18 03:40:00] [javac-output-288]   cast to Void for a varargs call
+[2025-12-18 03:40:00] [javac-output-288]   cast to Void[] for a non-varargs call and to suppress this warning
+[2025-12-18 03:40:13] [javac-output-288] /app/output/sleepiq/sources/com/facebook/o0/o0/i.java:163: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2025-12-18 03:40:13] [javac-output-288]             c2 = m.c(cls, str, null);
+[2025-12-18 03:40:13] [javac-output-288]                                ^
+[2025-12-18 03:40:13] [javac-output-288]   cast to Class<?> for a varargs call
+[2025-12-18 03:40:13] [javac-output-288]   cast to Class<?>[] for a non-varargs call and to suppress this warning
+[2025-12-18 03:40:18] [javac-output-288] /app/output/sleepiq/sources/com/fasterxml/jackson/databind/deser/std/NumberDeserializers.java:309: warning: [removal] Double(String) in Double has been deprecated and marked for removal
+[2025-12-18 03:40:18] [javac-output-288]                             return deserializationContext.isEnabled(DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS) ? new BigDecimal(trim) : new Double(trim);
+[2025-12-18 03:40:18] [javac-output-288]                                                                                                                                                 ^
+[2025-12-18 03:40:38] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/zzmh.java:99: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2025-12-18 03:40:38] [javac-output-288]                 this.E = AudioTrack.class.getMethod("getLatency", null);
+[2025-12-18 03:40:38] [javac-output-288]                                                                   ^
+[2025-12-18 03:40:38] [javac-output-288]   cast to Class<?> for a varargs call
+[2025-12-18 03:40:38] [javac-output-288]   cast to Class<?>[] for a non-varargs call and to suppress this warning
+[2025-12-18 03:40:40] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/zzhq.java:66: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+[2025-12-18 03:40:40] [javac-output-288]                 this.q = AudioTrack.class.getMethod("getLatency", null);
+[2025-12-18 03:40:40] [javac-output-288]                                                                   ^
+[2025-12-18 03:40:40] [javac-output-288]   cast to Class<?> for a varargs call
+[2025-12-18 03:40:40] [javac-output-288]   cast to Class<?>[] for a non-varargs call and to suppress this warning
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]     private static final Unsafe f12268b = gx.r();
+[2025-12-18 03:40:45] [javac-output-288]                          ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]     private static final Unsafe f12268b = gx.r();
+[2025-12-18 03:40:45] [javac-output-288]                          ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]     private static final Unsafe f12268b = gx.r();
+[2025-12-18 03:40:45] [javac-output-288]                          ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:291: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:446: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:866: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:1153: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:2235: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]             Unsafe unsafe = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]             ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:2813: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe2 = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:3446: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:45] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/aw.java:3476: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:45] [javac-output-288]         Unsafe unsafe2 = f12268b;
+[2025-12-18 03:40:45] [javac-output-288]         ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]     private static final Unsafe f12663b;
+[2025-12-18 03:40:49] [javac-output-288]                          ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]     private static final Unsafe f12663b;
+[2025-12-18 03:40:49] [javac-output-288]                          ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]     private static final Unsafe f12663b;
+[2025-12-18 03:40:49] [javac-output-288]                          ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:244: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         Unsafe a;
+[2025-12-18 03:40:49] [javac-output-288]         ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:244: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         Unsafe a;
+[2025-12-18 03:40:49] [javac-output-288]         ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:244: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         Unsafe a;
+[2025-12-18 03:40:49] [javac-output-288]         ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:246: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         d(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:246: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         d(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:246: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         d(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:60: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         a(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:60: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         a(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:60: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         a(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:124: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         b(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^
+[2025-12-18 03:40:49] [javac-output-288] /app/output/sleepiq/sources/com/google/android/gms/internal/ads/gx.java:124: warning: Unsafe is internal proprietary API and may be removed in a future release
+[2025-12-18 03:40:49] [javac-output-288]         b(Unsafe unsafe) {
+[2025-12-18 03:40:49] [javac-output-288]           ^

@@ -1,0 +1,10 @@
+[2025-12-18 03:55:03] This is codeql query run remote-user-input-modifying-System-properties.ql -d=/app/output/sleepiq_qldb --threads=8 -o outputs/remote-user-input-modifying-System-properties.bqrs
+[2025-12-18 03:55:03] Log file was started late.
+[2025-12-18 03:55:03] Calling plumbing command: codeql resolve ram --dataset=/app/output/sleepiq_qldb/db-java --format=json
+[2025-12-18 03:55:03] [PROGRESS] resolve ram> Stringpool size measured as 46170586
+[2025-12-18 03:55:03] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1018M"
+                      ]
+[2025-12-18 03:55:03] Chaining via /tmp/codeql.eNdQ3B5d to plumbing: execute queries -J-Xmx1018M --verbosity=progress --logdir=/app/output/sleepiq_qldb/log --evaluator-log-level=5 --threads=8 --warnings=show --dynamic-join-order-mode=none --qlconfig-file=/app/custom_queries/qlconfig.yml --output=/app/custom_queries/outputs/remote-user-input-modifying-System-properties.bqrs -- /app/output/sleepiq_qldb/db-java path:/app/custom_queries/remote-user-input-modifying-System-properties.ql
+[2025-12-18 03:55:03] Exiting with code 70

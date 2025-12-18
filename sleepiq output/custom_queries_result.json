@@ -1,0 +1,2108 @@
+{
+  "secret-token-from-RandomStringUtils": {
+    "#select": {
+      "columns": [
+        {
+          "name": "randomCall",
+          "kind": "Entity"
+        },
+        {
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    }
+  },
+  "remote-user-input-as-loop-bound": {
+    "edges": {
+      "columns": [
+        {
+          "name": "a",
+          "kind": "Entity"
+        },
+        {
+          "name": "b",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "getAttributeCount(...) : Number"
+          },
+          {
+            "label": "attributeCount"
+          },
+          "provenance",
+          "Src:MaD:686 "
+        ]
+      ]
+    },
+    "nodes": {
+      "columns": [
+        {
+          "name": "n",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "getAttributeCount(...) : Number"
+          },
+          "semmle.label",
+          "getAttributeCount(...) : Number"
+        ],
+        [
+          {
+            "label": "attributeCount"
+          },
+          "semmle.label",
+          "attributeCount"
+        ]
+      ]
+    },
+    "subpaths": {
+      "columns": [
+        {
+          "name": "arg",
+          "kind": "Entity"
+        },
+        {
+          "name": "par",
+          "kind": "Entity"
+        },
+        {
+          "name": "ret",
+          "kind": "Entity"
+        },
+        {
+          "name": "out",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": []
+    },
+    "#select": {
+      "columns": [
+        {
+          "kind": "Entity"
+        },
+        {
+          "name": "source",
+          "kind": "Entity"
+        },
+        {
+          "name": "sink",
+          "kind": "Entity"
+        },
+        {
+          "kind": "String"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "attributeCount"
+          },
+          {
+            "label": "getAttributeCount(...) : Number"
+          },
+          {
+            "label": "attributeCount"
+          },
+          "Loop bound is based on user input"
+        ]
+      ]
+    }
+  },
+  "public-or-protected-nested-type-in-non-public-enclosing": {
+    "#select": {
+      "columns": [
+        {
+          "name": "nestedType",
+          "kind": "Entity"
+        },
+        {
+          "name": "enclosing",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "f"
+          },
+          {
+            "label": "AlertController"
+          }
+        ],
+        [
+          {
+            "label": "RecycleListView"
+          },
+          {
+            "label": "AlertController"
+          }
+        ],
+        [
+          {
+            "label": "e"
+          },
+          {
+            "label": "AlertController"
+          }
+        ],
+        [
+          {
+            "label": "C0012a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "C0029b<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "C0029b"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "C0029b<>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "C0029b<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "C0030a"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<FT>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<FieldDescriptorType>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<?>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "s1"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "C0034b"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "b<ET>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<ET>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<ET>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "b<d>"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        [
+          {
+            "label": "BatteryChargingProxy"
+          },
+          {
+            "label": "ConstraintProxy"
+          }
+        ],
+        [
+          {
+            "label": "BatteryNotLowProxy"
+          },
+          {
+            "label": "ConstraintProxy"
+          }
+        ],
+        [
+          {
+            "label": "NetworkStateProxy"
+          },
+          {
+            "label": "ConstraintProxy"
+          }
+        ],
+        [
+          {
+            "label": "StorageNotLowProxy"
+          },
+          {
+            "label": "ConstraintProxy"
+          }
+        ],
+        [
+          {
+            "label": "InterfaceC0079b<h<c>,c>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "InterfaceC0079b"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<c>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "InterfaceC0079b<>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "InterfaceC0079b<L,T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "InterfaceC0079b<L,T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a<T>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "g"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "WhenMappings"
+          },
+          {
+            "label": "new FilterEventListener(...) { ... }"
+          }
+        ],
+        [
+          {
+            "label": "ExperimentType"
+          },
+          {
+            "label": "BaseExperiment"
+          }
+        ],
+        [
+          {
+            "label": "WhenMappings"
+          },
+          {
+            "label": "new DownloadEventListener(...) { ... }"
+          }
+        ],
+        [
+          {
+            "label": "WhenMappings"
+          },
+          {
+            "label": "new DownloadEventListener(...) { ... }"
+          }
+        ],
+        [
+          {
+            "label": "WhenMappings"
+          },
+          {
+            "label": "new DownloadEventListener(...) { ... }"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "ModelBuilderCallbackController"
+          }
+        ],
+        [
+          {
+            "label": "ViewState"
+          },
+          {
+            "label": "ViewHolderState"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "f"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "RequestState"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "RequestState"
+          }
+        ],
+        [
+          {
+            "label": "C0152a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "x2"
+          }
+        ],
+        [
+          {
+            "label": "Impl"
+          },
+          {
+            "label": "IMessengerCompat"
+          }
+        ],
+        [
+          {
+            "label": "Proxy"
+          },
+          {
+            "label": "IMessengerCompat"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "j"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "p"
+          }
+        ],
+        [
+          {
+            "label": "d<>"
+          },
+          {
+            "label": "BaseBehavior"
+          }
+        ],
+        [
+          {
+            "label": "d"
+          },
+          {
+            "label": "BaseBehavior"
+          }
+        ],
+        [
+          {
+            "label": "d"
+          },
+          {
+            "label": "h"
+          }
+        ],
+        [
+          {
+            "label": "FirebaseSessions"
+          },
+          {
+            "label": "FirebaseSessions"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "FirebaseSessions"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "a<>"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "t0"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "p"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "v5"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "e0"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "SafePublicationLazyImpl"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "SerializedMap"
+          }
+        ],
+        [
+          {
+            "label": "C0419a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "WildcardTypeImpl"
+          }
+        ],
+        [
+          {
+            "label": "C0412a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<FieldDescriptorType>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<?>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<e>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "b<FieldDescriptorType>"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "C0416b"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "c"
+          }
+        ],
+        [
+          {
+            "label": "d"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "d<>"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "C0322b"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "C0334b"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "C0343a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "C0344a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "n"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "m"
+          }
+        ],
+        [
+          {
+            "label": "C0339a"
+          },
+          {
+            "label": "m"
+          }
+        ],
+        [
+          {
+            "label": "C0374a"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "a"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "GeneratorSequence"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "DelimitedRangesSequence"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "MatcherMatchResult"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "b"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "MatcherMatchResult"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "i"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "h"
+          }
+        ],
+        [
+          {
+            "label": "C0425a"
+          },
+          {
+            "label": "h"
+          }
+        ],
+        [
+          {
+            "label": "a<>"
+          },
+          {
+            "label": "h"
+          }
+        ],
+        [
+          {
+            "label": "a<>"
+          },
+          {
+            "label": "i"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "j"
+          }
+        ],
+        [
+          {
+            "label": "a"
+          },
+          {
+            "label": "ClassValueCtorCache"
+          }
+        ],
+        [
+          {
+            "label": "BooleanArrayParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "BooleanParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "ByteArrayParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "ByteParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "CharArrayParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "CharacterParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "CollectionParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "DoubleParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "FloatParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "IBinderParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "IntegerParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "LinkedHashMapParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "MapParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "LinkedHashSetParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "LinkedListParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "ListParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "LongParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "SetParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "SparseArrayParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "SparseBooleanArrayParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "TreeMapParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "TreeSetParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "ParcelableParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "StringParcelable"
+          },
+          {
+            "label": "NonParcelRepository"
+          }
+        ],
+        [
+          {
+            "label": "c"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "c<>"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "c<T>"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "b"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "b<>"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "b<T>"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        [
+          {
+            "label": "t"
+          },
+          {
+            "label": "g"
+          }
+        ],
+        [
+          {
+            "label": "Factory<>"
+          },
+          {
+            "label": "ClassSpecializer<BoundMethodHandle,String,SpeciesData>"
+          }
+        ],
+        [
+          {
+            "label": "Factory"
+          },
+          {
+            "label": "ClassSpecializer"
+          }
+        ],
+        [
+          {
+            "label": "SpeciesData<>"
+          },
+          {
+            "label": "ClassSpecializer<BoundMethodHandle,String,SpeciesData>"
+          }
+        ],
+        [
+          {
+            "label": "SpeciesData"
+          },
+          {
+            "label": "ClassSpecializer"
+          }
+        ],
+        [
+          {
+            "label": "Factory<>"
+          },
+          {
+            "label": "ClassSpecializer<>"
+          }
+        ],
+        [
+          {
+            "label": "SpeciesData<>"
+          },
+          {
+            "label": "ClassSpecializer<>"
+          }
+        ]
+      ]
+    }
+  },
+  "BadPaddingException-not-properly-handled": {
+    "#select": {
+      "columns": [
+        {
+          "name": "badExceptionHandling",
+          "kind": "Entity"
+        },
+        {
+          "name": "message",
+          "kind": "String"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "catch (...)"
+          },
+          "Catches BadPaddingException or supertype but might not handle it properly"
+        ],
+        [
+          {
+            "label": "catch (...)"
+          },
+          "Catches BadPaddingException or supertype but might not handle it properly"
+        ],
+        [
+          {
+            "label": "catch (...)"
+          },
+          "Catches BadPaddingException or supertype but might not handle it properly"
+        ],
+        [
+          {
+            "label": "catch (...)"
+          },
+          "Catches BadPaddingException or supertype but might not handle it properly"
+        ],
+        [
+          {
+            "label": "zzdjk"
+          },
+          "Has `throws` clause which hides that BadPaddingException is thrown"
+        ],
+        [
+          {
+            "label": "a"
+          },
+          "Has `throws` clause which hides that BadPaddingException is thrown"
+        ],
+        [
+          {
+            "label": "a"
+          },
+          "Has `throws` clause which hides that BadPaddingException is thrown"
+        ],
+        [
+          {
+            "label": "a"
+          },
+          "Has `throws` clause which hides that BadPaddingException is thrown"
+        ],
+        [
+          {
+            "label": "a"
+          },
+          "Has `throws` clause which hides that BadPaddingException is thrown"
+        ]
+      ]
+    }
+  },
+  "no-native-method-arg-validation": {
+    "#select": {
+      "columns": [
+        {
+          "name": "src",
+          "kind": "Entity"
+        },
+        {
+          "name": "sink",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "getSize(...)"
+          }
+        ],
+        [
+          {
+            "label": "i3 : Number"
+          },
+          {
+            "label": "getColor(...)"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "getColor(...)"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "getColor(...)"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "getColor(...)"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "this.badgeColor"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "j2 : Number"
+          },
+          {
+            "label": "j2"
+          }
+        ],
+        [
+          {
+            "label": "j2 : Number"
+          },
+          {
+            "label": "j2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "i2 : Number"
+          },
+          {
+            "label": "i2"
+          }
+        ],
+        [
+          {
+            "label": "logLevel : Number"
+          },
+          {
+            "label": "logLevel"
+          }
+        ]
+      ]
+    }
+  },
+  "exception-message-injection": {
+    "edges": {
+      "columns": [
+        {
+          "name": "a",
+          "kind": "Entity"
+        },
+        {
+          "name": "b",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    },
+    "nodes": {
+      "columns": [
+        {
+          "name": "n",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    },
+    "subpaths": {
+      "columns": [
+        {
+          "name": "arg",
+          "kind": "Entity"
+        },
+        {
+          "name": "par",
+          "kind": "Entity"
+        },
+        {
+          "name": "ret",
+          "kind": "Entity"
+        },
+        {
+          "name": "out",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": []
+    },
+    "#select": {
+      "columns": [
+        {
+          "kind": "Entity"
+        },
+        {
+          "name": "source",
+          "kind": "Entity"
+        },
+        {
+          "name": "sink",
+          "kind": "Entity"
+        },
+        {
+          "kind": "String"
+        },
+        {
+          "kind": "Entity"
+        },
+        {
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    }
+  },
+  "usage-of-command-splitting-Runtime-exec": {
+    "#select": {
+      "columns": [
+        {
+          "name": "call",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": [
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ],
+        [
+          {
+            "label": "exec(...)"
+          }
+        ]
+      ]
+    }
+  },
+  "command-parsing-leaking-file-content": {
+    "edges": {
+      "columns": [
+        {
+          "name": "a",
+          "kind": "Entity"
+        },
+        {
+          "name": "b",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    },
+    "nodes": {
+      "columns": [
+        {
+          "name": "n",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    },
+    "subpaths": {
+      "columns": [
+        {
+          "name": "arg",
+          "kind": "Entity"
+        },
+        {
+          "name": "par",
+          "kind": "Entity"
+        },
+        {
+          "name": "ret",
+          "kind": "Entity"
+        },
+        {
+          "name": "out",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": []
+    },
+    "#select": {
+      "columns": [
+        {
+          "kind": "Entity"
+        },
+        {
+          "name": "source",
+          "kind": "Entity"
+        },
+        {
+          "name": "sink",
+          "kind": "Entity"
+        },
+        {
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    }
+  },
+  "remote-user-input-modifying-System-properties": {
+    "edges": {
+      "columns": [
+        {
+          "name": "a",
+          "kind": "Entity"
+        },
+        {
+          "name": "b",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    },
+    "nodes": {
+      "columns": [
+        {
+          "name": "n",
+          "kind": "Entity"
+        },
+        {
+          "name": "key",
+          "kind": "String"
+        },
+        {
+          "name": "val",
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    },
+    "subpaths": {
+      "columns": [
+        {
+          "name": "arg",
+          "kind": "Entity"
+        },
+        {
+          "name": "par",
+          "kind": "Entity"
+        },
+        {
+          "name": "ret",
+          "kind": "Entity"
+        },
+        {
+          "name": "out",
+          "kind": "Entity"
+        }
+      ],
+      "tuples": []
+    },
+    "#select": {
+      "columns": [
+        {
+          "kind": "Entity"
+        },
+        {
+          "name": "source",
+          "kind": "Entity"
+        },
+        {
+          "name": "sink",
+          "kind": "Entity"
+        },
+        {
+          "kind": "String"
+        }
+      ],
+      "tuples": []
+    }
+  }
+}
